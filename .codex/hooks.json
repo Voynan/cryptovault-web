@@ -12,6 +12,18 @@
             "statusMessage": "Checking UI changes"
           }
         ]
+      },
+      {
+        "matcher": "apply_patch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 .agents/skills/author-stamp/scripts/stamp.py hook",
+            "commandWindows": "python \".agents\\skills\\author-stamp\\scripts\\stamp.py\" hook",
+            "timeout": 15,
+            "statusMessage": "Stamp changed documentation"
+          }
+        ]
       }
     ],
     "Stop": [
@@ -23,6 +35,20 @@
             "commandWindows": "cmd /c if exist \".agents\\skills\\impeccable\\scripts\\impeccable.cmd\" \".agents\\skills\\impeccable\\scripts\\impeccable.cmd\" hook",
             "timeout": 30,
             "statusMessage": "Design deep pass"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "apply_patch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 .agents/skills/author-stamp/scripts/stamp.py hook",
+            "commandWindows": "python \".agents\\skills\\author-stamp\\scripts\\stamp.py\" hook",
+            "timeout": 15,
+            "statusMessage": "Snapshot documentation"
           }
         ]
       }

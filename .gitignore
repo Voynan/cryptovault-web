@@ -262,5 +262,11 @@ $RECYCLE.BIN/
 /.impeccable/config.local.json
 /.impeccable/hook.cache.json
 
-# Private developer diary
-/docs/dev/diary/
+# Private documentation workspace and author-stamp state
+/docs/dev/**
+!/docs/dev/**/
+!/docs/dev/README.md
+!/docs/dev/**/.keep
+/.author-stamp/
+__pycache__/
+.pytest_cache/

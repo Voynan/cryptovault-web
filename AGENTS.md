@@ -6,6 +6,12 @@ Write all new or updated code and documentation exclusively in English. This app
 
 The only exception is translated text in the web client's dedicated i18n resources, such as locale catalogs or translation dictionaries. Keep resource keys and localization code in English. Route localized component text through i18n.
 
+## Documentation
+
+Follow the [Voynan documentation standard](docs/README.md). Update the affected documents alongside behavior changes. Tests that verify documented acceptance criteria or requirements cite their IDs in the `it()` or `test()` title using the [traceability checker's conventions](tools/trace-check/README.md).
+
+Run `python tools/trace-check/trace_check.py --docs docs --tests CryptoVault/src` and `npx --yes markdownlint-cli2@0.23.3` when changing the documentation or its requirement coverage. Install the Python checker dependencies from `tools/trace-check/requirements.txt` if needed.
+
 ## Impeccable is required for visual changes
 
 - Load `$impeccable` before any visual change. If the skill is unavailable in the current session, read the installed [SKILL.md](.agents/skills/impeccable/SKILL.md). This applies to components, pages, layouts, UI states, displayed text, animations, styles, themes, tokens, and assets that affect presentation.

@@ -1,0 +1,17 @@
+{
+  // Keep the documentation checks scoped to the active scaffold.
+  "globs": ["docs/**/*.md", "tools/trace-check/README.md", ".agents/skills/author-stamp/SKILL.md"],
+  "gitignore": true,
+  "ignores": ["node_modules/**"],
+  "config": {
+    "default": true,
+    // Prose and tables are wrapped by the editor, not by hand.
+    "MD013": false,
+    // Front matter "title" and the H1 heading carry the same title on purpose.
+    "MD025": { "front_matter_title": "" },
+    // Raw HTML is not rendered consistently; <br> is needed inside table cells.
+    "MD033": { "allowed_elements": ["br"] },
+    // Aligned table pipes turn every one-cell edit into a whole-table diff.
+    "MD060": false
+  }
+}
