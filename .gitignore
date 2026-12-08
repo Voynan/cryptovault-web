@@ -257,3 +257,10 @@ $RECYCLE.BIN/
 # End of https://www.toptal.com/developers/gitignore/api/react,macos,windows,linux,node
 # Vercel CLI link
 .vercel
+
+# Impeccable local settings and hook state
+/.impeccable/config.local.json
+/.impeccable/hook.cache.json
+
+# Private developer diary
+/docs/dev/diary/
