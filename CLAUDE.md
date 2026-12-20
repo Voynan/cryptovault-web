@@ -2,6 +2,12 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+Claude Code follows the same project rules as other agents. Read [AGENTS.md](AGENTS.md) before changing code or documentation.
+
+## Superpowers
+
+Use Superpowers for every development task. Start with `superpowers:using-superpowers` and follow the [Superpowers rule](.claude/rules/superpowers.md). The plugin is enabled in [.claude/settings.json](.claude/settings.json).
+
 ## Commands
 
 ```bash

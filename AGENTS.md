@@ -1,5 +1,9 @@
 # CryptoVault Frontend
 
+## Superpowers
+
+Use Superpowers for every development task in this repository. Start with `superpowers:using-superpowers` and apply the skills relevant to the task. Codex reads this file and the project hooks in `.codex/hooks.json`. Claude Code reads `CLAUDE.md` and `.claude/rules/`. Agents that load `.agents/` follow `.agents/rules/`. The shared rule is [`.agents/rules/superpowers.md`](.agents/rules/superpowers.md).
+
 ## Language requirement
 
 Write all new or updated code and documentation exclusively in English. This applies to identifiers, comments, tests, configuration comments, README files, and user-facing text outside the localization resources.
