@@ -32,6 +32,7 @@ Run `python tools/trace-check/trace_check.py --docs docs --tests CryptoVault/src
 ## Development
 
 - The React 19 application uses Vite, TypeScript, and Tailwind and lives in `CryptoVault/`. Run `npm run dev`, `npm run lint`, `npm run build`, and `npm run preview` there. The project has no test runner configured.
+- Version 2 screens use shadcn components almost exclusively. Build forms, dialogs, menus and feedback states from `src/components/ui/`. Add a non-shadcn control only when shadcn has no equivalent, and keep that exception local.
 - Requests flow from page to hook to service to `apiInstance` (Axios). Use `VITE_API_BASE_URL` and preserve `withCredentials`, cookie-based refresh, and the `sessionExpired` event on refresh failure. Hooks manage loading and surface errors through `MessageContext` (Sonner).
 - `App.tsx` configures public and private routes. Preserve `AuthGuard` for `/app/*` and use the constants in `src/routes/paths.ts`. Shared contexts include `AuthContext`, `AccountContext`, and `MessageContext`.
 - Keep screens in `src/pages/` and domain components in `src/components/`. Update the Shadcn/Radix primitives in `src/components/ui/` when the change is part of the design system. Use the `@/` alias for modules under `src/`, keep shared types in `src/types/`, and use `ApiErrorResponse` for API errors.

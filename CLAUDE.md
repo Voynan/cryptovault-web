@@ -21,7 +21,7 @@ No test runner is configured.
 
 ## Architecture
 
-React 19 SPA built with Vite + TypeScript + Tailwind CSS. Deployed on Vercel (all routes rewrite to `/` for SPA routing).
+React 19 SPA built with Vite + TypeScript + Tailwind CSS. Deployed on Vercel (all routes rewrite to `/` for SPA routing). Version 2 screens use shadcn components almost exclusively.
 
 ### Request Flow
 
@@ -51,7 +51,7 @@ No Redux. The `src/store/` directory is empty.
 
 ### Component Conventions
 
-- **`src/components/ui/`** — Shadcn/Radix UI primitives. Don't modify these unless updating the design system.
+- **`src/components/ui/`** — Shadcn/Radix UI primitives. Version 2 screens use these almost exclusively. Don't modify these unless updating the design system. Add a non-shadcn control only when shadcn has no equivalent.
 - **`src/components/`** — Feature components (forms, tables). Generally one component per file.
 - **`src/pages/`** — Page-level components. Each corresponds to a route.
 - Use `@/` path alias for all imports from `src/`.
