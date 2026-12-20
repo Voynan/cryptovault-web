@@ -1,12 +1,12 @@
 ---
 id: PRD-002
 title: "Account access, verification and recovery"
-status: draft
+status: approved
 owner: "Kaio Vinícios"
 ---
 
 # PRD-002 — Account access, verification and recovery
-<!-- author-stamp: session=7cfb82b0-a33d-4c1a-b10a-171824c7147d | author=Kaio Vinícios <kvsgpro@outlook.com> | at=2026-12-19T22:46:35-03:00 -->
+<!-- author-stamp: session=7cfb82b0-a33d-4c1a-b10a-171824c7147d | author=Kaio Vinícios <kvsgpro@outlook.com> | at=2026-12-20T15:34:26-03:00 -->
 
 ## Problem
 <!-- author-stamp: session=7cfb82b0-a33d-4c1a-b10a-171824c7147d | author=Kaio Vinícios <kvsgpro@outlook.com> | at=2026-12-19T22:46:35-03:00 -->

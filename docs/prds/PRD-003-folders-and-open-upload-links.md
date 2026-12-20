@@ -1,12 +1,12 @@
 ---
 id: PRD-003
 title: "Organize files in folders and receive uploads through an open link"
-status: draft
+status: approved
 owner: "Kaio Vinícios"
 ---
 
 # PRD-003 — Organize files in folders and receive uploads through an open link
-<!-- author-stamp: session=7cfb82b0-a33d-4c1a-b10a-171824c7147d | author=Kaio Vinícios <kvsgpro@outlook.com> | at=2026-12-19T23:52:57-03:00 -->
+<!-- author-stamp: session=7cfb82b0-a33d-4c1a-b10a-171824c7147d | author=Kaio Vinícios <kvsgpro@outlook.com> | at=2026-12-20T15:34:26-03:00 -->
 
 ## Problem
 <!-- author-stamp: session=7cfb82b0-a33d-4c1a-b10a-171824c7147d | author=Kaio Vinícios <kvsgpro@outlook.com> | at=2026-12-19T23:52:57-03:00 -->
